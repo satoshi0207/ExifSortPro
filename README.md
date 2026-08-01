@@ -1,52 +1,63 @@
-# ExifSort Pro — Releases
+# ExifSortPro — Releases
 
 [**日本語**](#日本語) | [**English**](#english)
 
-> このリポジトリは **配布専用** です。ExifSort Pro の macOS / Windows 用バイナリのみが置かれます。**ソースコードは別の非公開リポジトリで開発されています**。
+> このリポジトリは **配布専用** です。ExifSortPro の macOS 用バイナリのみが置かれます。**ソースコードは別の非公開リポジトリで開発されています**。
 
-> This is a **distribution-only** repository for ExifSort Pro macOS / Windows binaries. **The source code is developed in a separate private repository.**
+> This is a **distribution-only** repository for ExifSortPro macOS binaries. **The source code is developed in a separate private repository.**
 
 ---
 
 ## 日本語
 
-### ExifSort Pro とは
+### ExifSortPro とは
 
-撮影日時・機種・場所などのメタデータをもとに、写真・動画を自動でフォルダ分けする macOS / Windows アプリ。
+撮影日時・機種・レンズなどのメタデータをもとに、写真・動画を自動でフォルダ分けする macOS アプリ。
 
 - 公式サイト: [https://exifsort.web.app/](https://exifsort.web.app/)
-- 元ファイルは **コピーのみ・無破壊**、いつでも巻き戻し可能
-- 買い切り、サブスクなし
+- 元ファイルは **コピーのみ・無破壊**。移動もリネームもせず、いつでも巻き戻せます
+- 買い切り（予定）、サブスクなし
 - 完全オフライン、外部送信ゼロ
 
-### ダウンロード
+### いまはベータテスト中です
 
-[**最新版を入手 → Releases ページ**](https://github.com/satoshi0207/ExifSortPro/releases/latest)
+一般公開ではなく、**招待制**で少人数のテスターに使っていただいている段階です。
+参加のお申し込みは [https://exifsort.web.app/details/#beta](https://exifsort.web.app/details/#beta) からどうぞ。
 
-| OS | ファイル |
+### 動作環境
+
+| | |
 |---|---|
-| macOS 12 (Monterey) 以降 (Apple Silicon) | `ExifSort-Pro-macOS.dmg` |
-| Windows 10 / 11 (64-bit) | `ExifSort-Pro-Windows.zip` |
+| macOS | **12 Monterey 以降** |
+| CPU | **Apple Silicon・Intel 両対応**（universal2 の1本） |
+| ファイル | `ExifSortPro-0.1.0-beta1.dmg`（約 77 MB） |
+
+⚠️ **Intel Mac をお持ちの方へ。** 実機での起動確認ができていません。
+**動いた／動かなかった、どちらでもご一報いただけると助かります。**
 
 ### インストール
 
-#### macOS
 1. `.dmg` をダブルクリック
-2. アイコンを「Applications」フォルダにドラッグ
-3. 初回起動: Finder で **右クリック → 開く** をクリック (未署名のため)
-4. 「ディスクイメージから起動しています」と出たら、Applications フォルダから起動
+2. アイコンを **Applications** フォルダにドラッグ
+3. Applications フォルダから起動
 
-#### Windows
-1. `.zip` をダウンロード → 右クリック → 「すべて展開」
-2. 展開したフォルダ内の `ExifSort Pro.exe` をダブルクリック
-3. SmartScreen 警告が出たら **「詳細情報」→「実行」**
+Developer ID 署名 + Apple 公証済みで、`.app` 側にも公証チケットを貼ってあります。
+**ダブルクリックでそのまま起動でき、Gatekeeper の警告は出ません。**
+インターネットに繋がっていない状態でも初回から起動できます。
 
-詳しい使い方は [USER_GUIDE](https://exifsort.web.app/) (近日公開予定) を参照。
+「ExifSortPro はディスクイメージから起動しています」と出たときは、DMG の中身を
+直接開いています。手順 2 のドラッグをしてから、Applications 側で起動し直してください。
+
+### 使い方
+
+[https://exifsort.web.app/guide](https://exifsort.web.app/guide)
 
 ### 不具合報告 / フィードバック
 
-このリポジトリの [Issues](https://github.com/satoshi0207/ExifSortPro/issues/new) からどうぞ。
-β 版なので、どんな小さな違和感でも歓迎します。
+- メール: [support@santaworks.net](mailto:support@santaworks.net)
+- GitHub をお使いの方は、このリポジトリの [Issues](https://github.com/satoshi0207/ExifSortPro/issues/new) からでもどうぞ
+
+ベータ版です。どんな小さな違和感でも歓迎します。
 
 ### ライセンス
 
@@ -57,43 +68,54 @@ MIT License — [`LICENSE`](LICENSE) 参照。
 
 ## English
 
-### What is ExifSort Pro
+### What is ExifSortPro
 
-A macOS / Windows app that auto-sorts your photos and videos into folders using their EXIF metadata (capture date, camera model, location, etc.).
+A macOS app that sorts your photos and videos into folders using their metadata — capture date, camera body, lens, and so on.
 
 - Website: [https://exifsort.web.app/](https://exifsort.web.app/)
-- **Copy-only · originals never modified**, fully rewindable
-- One-time purchase, no subscription
+- **Copy-only — originals are never modified.** Nothing is moved or renamed, and every run can be rolled back
+- One-time purchase (planned), no subscription
 - Fully offline, zero telemetry
 
-### Download
+### Currently in beta
 
-[**Get the latest version → Releases page**](https://github.com/satoshi0207/ExifSortPro/releases/latest)
+This is not a general release. ExifSortPro is being tested by a small, **invite-only** group.
+To ask for an invitation, see [https://exifsort.web.app/details/#beta](https://exifsort.web.app/details/#beta).
 
-| OS | File |
+### Requirements
+
+| | |
 |---|---|
-| macOS 12 (Monterey) or later (Apple Silicon) | `ExifSort-Pro-macOS.dmg` |
-| Windows 10 / 11 (64-bit) | `ExifSort-Pro-Windows.zip` |
+| macOS | **12 Monterey or later** |
+| CPU | **Apple Silicon and Intel** (a single universal2 build) |
+| File | `ExifSortPro-0.1.0-beta1.dmg` (~77 MB) |
+
+⚠️ **If you have an Intel Mac:** this build has not yet been launched on real Intel hardware.
+**Please let us know either way — whether it worked or not.**
 
 ### Install
 
-#### macOS
 1. Double-click the `.dmg`
 2. Drag the icon into the **Applications** folder
-3. On first launch: **right-click → Open** in Finder (the build is unsigned)
-4. If "launched from a disk image" warns, launch from the Applications folder instead
+3. Launch it from Applications
 
-#### Windows
-1. Download the `.zip`, right-click and **Extract All**
-2. Double-click `ExifSort Pro.exe` inside the extracted folder
-3. If SmartScreen warns, click **More info → Run anyway**
+The app is signed with a Developer ID and notarized by Apple, and the notarization ticket is
+stapled to the `.app` itself. **Double-click launches it — no Gatekeeper warning**, and it
+works on the very first launch even with no internet connection.
 
-See the [USER_GUIDE](https://exifsort.web.app/) (coming soon) for full usage.
+If you see "ExifSortPro is being launched from a disk image", you opened it from inside the
+DMG. Do step 2 first, then launch the copy in Applications.
+
+### Usage
+
+[https://exifsort.web.app/guide](https://exifsort.web.app/guide)
 
 ### Feedback
 
-Please file bugs or suggestions in [this repo's Issues](https://github.com/satoshi0207/ExifSortPro/issues/new).
-This is a beta release — even small bits of friction are welcome reports.
+- Email: [support@santaworks.net](mailto:support@santaworks.net)
+- If you use GitHub, this repo's [Issues](https://github.com/satoshi0207/ExifSortPro/issues/new) work too
+
+This is a beta — even small bits of friction are welcome reports.
 
 ### License
 
