@@ -61,8 +61,13 @@ Developer ID 署名 + Apple 公証済みで、`.app` 側にも公証チケット
 
 ### ライセンス
 
-MIT License — [`LICENSE`](LICENSE) 参照。
-同梱の ExifTool (Phil Harvey 作) は Artistic / GPL デュアルライセンスで配布されています。
+ExifSortPro 本体は **All Rights Reserved**（独自ライセンス）です。評価目的での利用は
+認めていますが、再配布・改変版の公開はできません。全文は [`LICENSE`](LICENSE) にあります。
+
+同梱している ExifTool・Qt / PySide6・PyExifTool・Python は、**それぞれ自身のライセンスの
+ままです。**どれをどの条件で使っているか、ソースの入手先、Qt の差し替え方法は
+[`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md) に、全文は
+[`licenses/`](licenses/) にあります。同じものが `.app` の中にも入っています。
 
 ---
 
@@ -119,5 +124,10 @@ This is a beta — even small bits of friction are welcome reports.
 
 ### License
 
-MIT License — see [`LICENSE`](LICENSE).
-The bundled ExifTool (by Phil Harvey) is distributed under the Artistic / GPL dual license.
+ExifSortPro itself is **All Rights Reserved**. Evaluation is permitted;
+redistribution and publishing modified versions are not. See [`LICENSE`](LICENSE).
+
+The bundled ExifTool, Qt / PySide6, PyExifTool and Python each **keep their own
+licence**. Which arm applies, where to get the sources, and how to swap the bundled
+Qt are documented in [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md), with the
+full texts in [`licenses/`](licenses/). The same files ship inside the `.app`.

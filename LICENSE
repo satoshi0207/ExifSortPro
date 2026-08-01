@@ -1,30 +1,38 @@
-MIT License
-
+ExifSortPro
 Copyright (c) 2026 satoshi (syamada125@gmail.com)
+All Rights Reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This repository distributes compiled builds of ExifSortPro. Downloading a
+build does not grant permission to use, copy, modify, or redistribute it,
+except as expressly permitted below. The source code is developed in a
+separate private repository and is not published here.
 
-The above copyright notice and this permission notice shall be included in
-all copies or substantial portions of the Software.
+Permitted without a separate agreement:
+  - Evaluating the compiled application within its built-in trial limits
+  - Reporting bugs or suggesting improvements via GitHub issues
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
-THE SOFTWARE.
+Not permitted without prior written consent from the copyright holder:
+  - Redistribution of the source code or any compiled binary
+  - Publication of modified or derivative works
+  - Commercial use beyond a valid purchased license
+  - Circumventing or bypassing the licensing / trial mechanisms
+  - Removing or altering copyright, authorship, or license notices
+
+For commercial licensing or usage inquiries, contact:
+  syamada125@gmail.com
 
 ================================================================================
 THIRD-PARTY COMPONENTS
 
-ExifSort Pro distributions (especially the macOS .app bundle and Windows
-.exe) include unmodified copies of the following third-party software:
+ExifSortPro distributions (especially the macOS .app bundle) include
+unmodified copies of the following third-party software. These components
+retain their own licences and copyright; bundling them does not relicense
+them under this proprietary license.
+
+See ``THIRD-PARTY-NOTICES.md`` for the notice, and ``licenses/`` for the FULL
+TEXT of every licence below. Both ship inside the .app bundle. Naming a licence
+is not enough — the LGPL in particular requires the text itself to travel with
+each copy.
 
 * ExifTool by Phil Harvey
   Dual-licensed: GNU General Public License (any version) OR
@@ -42,6 +50,3 @@ ExifSort Pro distributions (especially the macOS .app bundle and Windows
 * PyExifTool by Kevin M (sylikc), Sven Marnach et al.
   Dual-licensed: GPL-3.0+ OR BSD.
   Source: https://github.com/sylikc/pyexiftool
-
-These components retain their own licences and copyright; bundling them
-does not relicense them under MIT.

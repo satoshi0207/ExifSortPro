@@ -1,0 +1,36 @@
+ExifTool — bundled inside ExifSortPro
+=====================================
+
+ExifSortPro ships an unmodified copy of ExifTool by Phil Harvey under
+its existing dual licence (GNU General Public License or Perl Artistic
+Licence — at the user's choice).
+
+  Copyright (c) 2003-present, Phil Harvey  <philharvey66 at gmail.com>
+
+  This is free software; you can redistribute it and/or modify it under
+  the same terms as Perl itself, i.e. under the terms of either:
+
+    a) the GNU General Public License as published by the Free Software
+       Foundation; either version 1, or (at your option) any later
+       version, OR
+    b) the "Artistic Licence" which comes with Perl.
+
+  ExifTool is distributed in the hope that it will be useful, but WITHOUT
+  ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+  FITNESS FOR A PARTICULAR PURPOSE.
+
+The full ExifTool source code, documentation, and licence text are
+available at:
+
+    https://exiftool.org/
+
+The bundled binary lives at:
+
+    <ExifSortPro.app>/Contents/Frameworks/resources/exiftool/macos/
+
+You can replace it with any compatible ExifTool build of your own
+(``EXIFSORT_EXIFTOOL=/path/to/exiftool`` overrides the bundled one).
+
+ExifSortPro itself is a separate project; its own licence is in the
+top-level ``LICENSE`` file. Bundling ExifTool here does NOT extend
+ExifSortPro's licence to ExifTool, nor vice versa.
